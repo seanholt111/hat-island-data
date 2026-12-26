@@ -1,0 +1,175 @@
+{
+  "schema_version": 2,
+  "source_url": "https://hatisland.org/ferry/",
+  "calendar_url": "https://hatisland.org/event-directory/",
+  "events_feed_url": "https://hatisland.org/feed/?post_type=stec_event",
+  "search_feed_url": "https://hatisland.org/search/ferry/feed/rss2/",
+  "source_label": "Hat Island Community Association ferry page",
+  "checked_at": "2026-12-26T09:35:00-06:00",
+  "page_modified_at": "2026-10-05",
+  "season_label": "Winter 2026/2027",
+  "timezone": "America/Los_Angeles",
+  "vessel": "Another Holiday",
+  "disclaimer": "Estimates. Posted schedule checked daily from hatisland.org/ferry and event calendar.",
+  "weekly": {
+    "monday": [
+      {
+        "depart": "08:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "09:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      },
+      {
+        "depart": "16:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "17:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      }
+    ],
+    "tuesday": [
+      {
+        "depart": "08:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "09:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      },
+      {
+        "depart": "16:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "17:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      }
+    ],
+    "wednesday": [],
+    "thursday": [
+      {
+        "depart": "08:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "09:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      },
+      {
+        "depart": "16:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "17:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      }
+    ],
+    "friday": [
+      {
+        "depart": "11:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "12:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      },
+      {
+        "depart": "19:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "20:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      }
+    ],
+    "saturday": [
+      {
+        "depart": "08:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "09:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      },
+      {
+        "depart": "16:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "17:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      }
+    ],
+    "sunday": [
+      {
+        "depart": "08:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "09:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      },
+      {
+        "depart": "16:00",
+        "from": "Everett",
+        "to": "Hat Island"
+      },
+      {
+        "depart": "17:00",
+        "from": "Hat Island",
+        "to": "Everett"
+      }
+    ]
+  },
+  "exceptions": [
+    {
+      "date": "2027-01-19",
+      "title": "No afternoon ferry \u2014 Coast Guard haul-out",
+      "summary": "4p and 5p canceled; back in service Thursday, January 21",
+      "notice_url": "https://hatisland.org/stec_event/ferry-schedule-change-january-19th/",
+      "posted_at": "2026-12-18",
+      "sailings": [
+        {
+          "depart": "08:00",
+          "from": "Everett",
+          "to": "Hat Island"
+        },
+        {
+          "depart": "09:00",
+          "from": "Hat Island",
+          "to": "Everett"
+        }
+      ],
+      "canceled_departs": [
+        "16:00",
+        "17:00"
+      ]
+    }
+  ],
+  "unparsed_notices": []
+}
