@@ -1,0 +1,55 @@
+name: Forecast Snapshot Logger
+
+on:
+  schedule:
+    - cron: "0 14 * * *"   # 6 AM PST / 7 AM PDT
+    - cron: "0 2 * * *"    # 6 PM PST / 7 PM PDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forecast-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Capture forecast snapshot
+        id: snap
+        run: python3 scripts/snapshot_forecasts.py
+
+      - name: Commit and push snapshot
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshots/
+          if git diff --cached --quiet; then
+            echo "No snapshot changes to commit."
+            exit 0
+          fi
+          git commit -m "snapshot: ${{ steps.snap.outputs.captured_at_utc }} (${{ steps.snap.outputs.ok }}/${{ steps.snap.outputs.total }} sources)"
+          for attempt in 1 2 3; do
+            # Rebase onto whatever the daily ferry watcher may have pushed meanwhile.
+            git pull --rebase origin main
+            if git push origin main; then
+              echo "Pushed on attempt $attempt."
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying."
+            sleep 5
+          done
+          echo "Could not push snapshot after 3 attempts."
+          exit 1
